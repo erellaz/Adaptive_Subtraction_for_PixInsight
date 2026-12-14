@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/github/1426141693.svg)](https://doi.org/10.5281/zenodo.25130477)  
 # AdaptiveSubtraction for PixInsight
 
 Remove an unwanted signal from an astronomical image by subtracting a **model** of it, after matching the model to the image.
